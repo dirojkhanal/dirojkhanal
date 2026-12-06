@@ -20,7 +20,6 @@ I build production-grade full-stack web applications using the MERN stack and Ne
 - Learning advanced Next.js patterns, system design, and LLMs in production.
 - Based in Kathmandu; available for remote work, freelance, and full-time roles.
 ---
-
 ## Tech Stack
 
 **Frontend**
